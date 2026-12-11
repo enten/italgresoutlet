@@ -1,0 +1,8 @@
+_iub.csRC = { consApiKey: 'E5lRZWAaacZsNZU5hMFACYhUyHLsyGlz', consentDatabasePublicKey: 'EMcYMSPV0rDcRWHO4wrXxrX0UoESCTla', publicId: '97bdcd3a-53f4-4401-9342-c31bc4201463', floatingGroup: false };
+_iub.csEnabled = true;
+_iub.csPurposes = [4,1,7,3];
+_iub.cpUpd = 1700990777;
+_iub.csFeatures = {"geolocation_setting":true,"cookie_solution_white_labeling":1,"rejection_recovery":false,"full_customization":true,"multiple_languages":true,"mobile_app_integration":false};
+_iub.csT = null;
+_iub.googleConsentModeV2 = true;
+_iub.totalNumberOfProviders = 10;
